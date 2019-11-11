@@ -1,1 +1,4 @@
-Welcome to the LP wiki!
+# Лингвистический процессор
+
+ - [[Задание|Task]]
+ - [[Описание функций|functions_description]]
